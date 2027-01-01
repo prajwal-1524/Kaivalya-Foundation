@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weekly Timetable | Kaivalya Yoga</title>
+  <meta name="description" content="Sample weekly yoga timetable with level filters and booking enquiries.">
+  <meta name="theme-color" content="#263D32">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.className = 'js';</script>
+  <script src="js/script.js" defer></script>
+</head>
+<body class="">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main">
+      <a class="brand" href="index.html" aria-label="Kaivalya, home"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M33 9.5A17 17 0 1 0 37 20"/><path d="M8 20c3-6 8-6 12 0s9 6 12 0c-3-6-8-6-12 0s-9 6-12 0Z"/></svg><span>KAIVALYA</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span><b class="sr-only">Open menu</b></button>
+      <ul class="menu" id="menu">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="classes.html">Classes</a></li>
+<li><a href="schedule.html" aria-current="page">Schedule</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li>
+<a class="btn small" href="contact.html#book">Book a class</a></li></ul>
+    </nav>
+  </header>
+  <main id="main">
+<header class="page-hero">
+<div class="wrap">
+<div>
+<p class="eyebrow">Weekly schedule</p>
+<h1>Make space <em>in your week</em></h1></div>
+<p class="lead">Morning, midday and evening classes, seven days a week.</p></div></header>
+<section class="wrap" style="padding-bottom:var(--space)" aria-label="Timetable">
+<div class="filters" role="group" aria-label="Filter classes">
+<button type="button" data-filter="all" aria-pressed="true">All classes</button>
+<button type="button" data-filter="beginner" aria-pressed="false">Beginner</button>
+<button type="button" data-filter="intermediate" aria-pressed="false">Intermediate</button>
+<button type="button" data-filter="advanced" aria-pressed="false">Advanced</button>
+<button type="button" data-filter="meditation" aria-pressed="false">Meditation</button></div>
+<p class="note" id="filter-status" aria-live="polite">Showing all classes this week.</p>
+<p class="note">Sample timetable for demonstration. Times are studio local time. Beginner and Intermediate include all-level classes.</p>
+<section class="day" aria-labelledby="d-Monday">
+<h2 id="d-Monday">Monday</h2>
+<table><caption class="sr-only">Monday classes</caption><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup>
+<thead>
+<tr><th scope="col">Time</th><th scope="col">Class</th><th scope="col">Duration</th><th scope="col">Level</th><th scope="col"><span class="sr-only">Booking</span></th></tr></thead>
+<tbody>
+<tr data-tags="beginner"><td>07:00</td><th scope="row">Hatha Yoga</th><td>60 min</td><td>Beginner</td><td>
+<a class="btn ghost small" href="contact.html?class=Hatha%20Yoga&amp;slot=Monday%2007%3A00%20Hatha%20Yoga#book" aria-label="Book Hatha Yoga, Monday 07:00">Book</a></td></tr>
+<tr data-tags="beginner intermediate meditation"><td>12:30</td><th scope="row">Meditation</th><td>30 min</td><td>All levels</td><td>
+<a class="btn ghost small" href="contact.html?class=Meditation&amp;slot=Monday%2012%3A30%20Meditation#book" aria-label="Book Meditation, Monday 12:30">Book</a></td></tr>
+<tr data-tags="intermediate"><td>18:00</td><th scope="row">Vinyasa Yoga</th><td>75 min</td><td>Intermediate</td><td>
+<a class="btn ghost small" href="contact.html?class=Vinyasa%20Yoga&amp;slot=Monday%2018%3A00%20Vinyasa%20Yoga#book" aria-label="Book Vinyasa Yoga, Monday 18:00">Book</a></td></tr></tbody></table></section>
+<section class="day" aria-labelledby="d-Tuesday">
+<h2 id="d-Tuesday">Tuesday</h2>
+<table><caption class="sr-only">Tuesday classes</caption><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup>
+<thead>
+<tr><th scope="col">Time</th><th scope="col">Class</th><th scope="col">Duration</th><th scope="col">Level</th><th scope="col"><span class="sr-only">Booking</span></th></tr></thead>
+<tbody>
+<tr data-tags="advanced"><td>06:30</td><th scope="row">Ashtanga Yoga</th><td>90 min</td><td>Advanced</td><td>
+<a class="btn ghost small" href="contact.html?class=Ashtanga%20Yoga&amp;slot=Tuesday%2006%3A30%20Ashtanga%20Yoga#book" aria-label="Book Ashtanga Yoga, Tuesday 06:30">Book</a></td></tr>
+<tr data-tags="beginner"><td>10:00</td><th scope="row">Hatha Yoga</th><td>60 min</td><td>Beginner</td><td>
+<a class="btn ghost small" href="contact.html?class=Hatha%20Yoga&amp;slot=Tuesday%2010%3A00%20Hatha%20Yoga#book" aria-label="Book Hatha Yoga, Tuesday 10:00">Book</a></td></tr>
+<tr data-tags="beginner intermediate"><td>19:00</td><th scope="row">Yin Yoga</th><td>60 min</td><td>All levels</td><td>
+<a class="btn ghost small" href="contact.html?class=Yin%20Yoga&amp;slot=Tuesday%2019%3A00%20Yin%20Yoga#book" aria-label="Book Yin Yoga, Tuesday 19:00">Book</a></td></tr></tbody></table></section>
+<section class="day" aria-labelledby="d-Wednesday">
+<h2 id="d-Wednesday">Wednesday</h2>
+<table><caption class="sr-only">Wednesday classes</caption><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup>
+<thead>
+<tr><th scope="col">Time</th><th scope="col">Class</th><th scope="col">Duration</th><th scope="col">Level</th><th scope="col"><span class="sr-only">Booking</span></th></tr></thead>
+<tbody>
+<tr data-tags="beginner intermediate"><td>07:00</td><th scope="row">Pranayama</th><td>45 min</td><td>All levels</td><td>
+<a class="btn ghost small" href="contact.html?class=Pranayama&amp;slot=Wednesday%2007%3A00%20Pranayama#book" aria-label="Book Pranayama, Wednesday 07:00">Book</a></td></tr>
+<tr data-tags="beginner"><td>17:30</td><th scope="row">Hatha Yoga</th><td>60 min</td><td>Beginner</td><td>
+<a class="btn ghost small" href="contact.html?class=Hatha%20Yoga&amp;slot=Wednesday%2017%3A30%20Hatha%20Yoga#book" aria-label="Book Hatha Yoga, Wednesday 17:30">Book</a></td></tr>
+<tr data-tags="beginner intermediate meditation"><td>19:00</td><th scope="row">Meditation</th><td>30 min</td><td>All levels</td><td>
+<a class="btn ghost small" href="contact.html?class=Meditation&amp;slot=Wednesday%2019%3A00%20Meditation#book" aria-label="Book Meditation, Wednesday 19:00">Book</a></td></tr></tbody></table></section>
+<section class="day" aria-labelledby="d-Thursday">
+<h2 id="d-Thursday">Thursday</h2>
+<table><caption class="sr-only">Thursday classes</caption><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup>
+<thead>
+<tr><th scope="col">Time</th><th scope="col">Class</th><th scope="col">Duration</th><th scope="col">Level</th><th scope="col"><span class="sr-only">Booking</span></th></tr></thead>
+<tbody>
+<tr data-tags="advanced"><td>06:30</td><th scope="row">Ashtanga Yoga</th><td>90 min</td><td>Advanced</td><td>
+<a class="btn ghost small" href="contact.html?class=Ashtanga%20Yoga&amp;slot=Thursday%2006%3A30%20Ashtanga%20Yoga#book" aria-label="Book Ashtanga Yoga, Thursday 06:30">Book</a></td></tr>
+<tr data-tags="intermediate"><td>12:30</td><th scope="row">Vinyasa Yoga</th><td>75 min</td><td>Intermediate</td><td>
+<a class="btn ghost small" href="contact.html?class=Vinyasa%20Yoga&amp;slot=Thursday%2012%3A30%20Vinyasa%20Yoga#book" aria-label="Book Vinyasa Yoga, Thursday 12:30">Book</a></td></tr>
+<tr data-tags="beginner intermediate"><td>18:30</td><th scope="row">Yin Yoga</th><td>60 min</td><td>All levels</td><td>
+<a class="btn ghost small" href="contact.html?class=Yin%20Yoga&amp;slot=Thursday%2018%3A30%20Yin%20Yoga#book" aria-label="Book Yin Yoga, Thursday 18:30">Book</a></td></tr></tbody></table></section>
+<section class="day" aria-labelledby="d-Friday">
+<h2 id="d-Friday">Friday</h2>
+<table><caption class="sr-only">Friday classes</caption><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup>
+<thead>
+<tr><th scope="col">Time</th><th scope="col">Class</th><th scope="col">Duration</th><th scope="col">Level</th><th scope="col"><span class="sr-only">Booking</span></th></tr></thead>
+<tbody>
+<tr data-tags="intermediate"><td>07:00</td><th scope="row">Vinyasa Yoga</th><td>75 min</td><td>Intermediate</td><td>
+<a class="btn ghost small" href="contact.html?class=Vinyasa%20Yoga&amp;slot=Friday%2007%3A00%20Vinyasa%20Yoga#book" aria-label="Book Vinyasa Yoga, Friday 07:00">Book</a></td></tr>
+<tr data-tags="beginner intermediate"><td>17:30</td><th scope="row">Pranayama</th><td>45 min</td><td>All levels</td><td>
+<a class="btn ghost small" href="contact.html?class=Pranayama&amp;slot=Friday%2017%3A30%20Pranayama#book" aria-label="Book Pranayama, Friday 17:30">Book</a></td></tr>
+<tr data-tags="beginner intermediate meditation"><td>18:30</td><th scope="row">Meditation</th><td>30 min</td><td>All levels</td><td>
+<a class="btn ghost small" href="contact.html?class=Meditation&amp;slot=Friday%2018%3A30%20Meditation#book" aria-label="Book Meditation, Friday 18:30">Book</a></td></tr></tbody></table></section>
+<section class="day" aria-labelledby="d-Saturday">
+<h2 id="d-Saturday">Saturday</h2>
+<table><caption class="sr-only">Saturday classes</caption><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup>
+<thead>
+<tr><th scope="col">Time</th><th scope="col">Class</th><th scope="col">Duration</th><th scope="col">Level</th><th scope="col"><span class="sr-only">Booking</span></th></tr></thead>
+<tbody>
+<tr data-tags="beginner"><td>08:00</td><th scope="row">Hatha Yoga</th><td>60 min</td><td>Beginner</td><td>
+<a class="btn ghost small" href="contact.html?class=Hatha%20Yoga&amp;slot=Saturday%2008%3A00%20Hatha%20Yoga#book" aria-label="Book Hatha Yoga, Saturday 08:00">Book</a></td></tr>
+<tr data-tags="intermediate"><td>10:00</td><th scope="row">Vinyasa Yoga</th><td>75 min</td><td>Intermediate</td><td>
+<a class="btn ghost small" href="contact.html?class=Vinyasa%20Yoga&amp;slot=Saturday%2010%3A00%20Vinyasa%20Yoga#book" aria-label="Book Vinyasa Yoga, Saturday 10:00">Book</a></td></tr>
+<tr data-tags="beginner intermediate"><td>16:00</td><th scope="row">Yin Yoga</th><td>60 min</td><td>All levels</td><td>
+<a class="btn ghost small" href="contact.html?class=Yin%20Yoga&amp;slot=Saturday%2016%3A00%20Yin%20Yoga#book" aria-label="Book Yin Yoga, Saturday 16:00">Book</a></td></tr></tbody></table></section>
+<section class="day" aria-labelledby="d-Sunday">
+<h2 id="d-Sunday">Sunday</h2>
+<table><caption class="sr-only">Sunday classes</caption><colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"><col class="c5"></colgroup>
+<thead>
+<tr><th scope="col">Time</th><th scope="col">Class</th><th scope="col">Duration</th><th scope="col">Level</th><th scope="col"><span class="sr-only">Booking</span></th></tr></thead>
+<tbody>
+<tr data-tags="beginner intermediate meditation"><td>07:30</td><th scope="row">Meditation</th><td>30 min</td><td>All levels</td><td>
+<a class="btn ghost small" href="contact.html?class=Meditation&amp;slot=Sunday%2007%3A30%20Meditation#book" aria-label="Book Meditation, Sunday 07:30">Book</a></td></tr>
+<tr data-tags="advanced"><td>09:00</td><th scope="row">Ashtanga Yoga</th><td>90 min</td><td>Advanced</td><td>
+<a class="btn ghost small" href="contact.html?class=Ashtanga%20Yoga&amp;slot=Sunday%2009%3A00%20Ashtanga%20Yoga#book" aria-label="Book Ashtanga Yoga, Sunday 09:00">Book</a></td></tr>
+<tr data-tags="beginner intermediate"><td>17:00</td><th scope="row">Yin Yoga</th><td>60 min</td><td>All levels</td><td>
+<a class="btn ghost small" href="contact.html?class=Yin%20Yoga&amp;slot=Sunday%2017%3A00%20Yin%20Yoga#book" aria-label="Book Yin Yoga, Sunday 17:00">Book</a></td></tr></tbody></table></section>
+</section>
+<section class="section sand" aria-labelledby="faq-title">
+<div class="wrap split" style="align-items:start">
+<div class="reveal">
+<p class="eyebrow">Before you arrive</p>
+<h2 id="faq-title">Questions, <em>gently answered</em></h2>
+<p>Still unsure? <a href="contact.html">Write to us</a>.</p></div>
+<div class="reveal">
+<div class="faq">
+<h3>
+<button type="button" id="fq0" aria-expanded="false" aria-controls="fa0">I have never done yoga. Where should I start?</button></h3>
+<div class="faq-panel" id="fa0" role="region" aria-labelledby="fq0">
+<div>
+<p>Begin with Hatha or Meditation. Tell your teacher you are new, and about any injuries, before class starts.</p></div></div>
+<h3>
+<button type="button" id="fq1" aria-expanded="false" aria-controls="fa1">Do I need to be flexible?</button></h3>
+<div class="faq-panel" id="fa1" role="region" aria-labelledby="fq1">
+<div>
+<p>No. Flexibility is something practice may develop, not an entry requirement. Blocks, straps and bolsters help each posture fit your body.</p></div></div>
+<h3>
+<button type="button" id="fq2" aria-expanded="false" aria-controls="fa2">What should I bring?</button></h3>
+<div class="faq-panel" id="fa2" role="region" aria-labelledby="fq2">
+<div>
+<p>Comfortable clothing and water. A personal mat is welcome. Please check with the studio which props are provided.</p></div></div>
+<h3>
+<button type="button" id="fq3" aria-expanded="false" aria-controls="fa3">I have an injury or health condition, or I am pregnant. Can I join?</button></h3>
+<div class="faq-panel" id="fa3" role="region" aria-labelledby="fq3">
+<div>
+<p>Please speak to your doctor first, then to your teacher before booking. Some practices and breathing techniques may need changing or avoiding.</p></div></div>
+<h3>
+<button type="button" id="fq4" aria-expanded="false" aria-controls="fa4">How soon before class should I arrive?</button></h3>
+<div class="faq-panel" id="fa4" role="region" aria-labelledby="fq4">
+<div>
+<p>Ten minutes early gives you time to settle, set up and ask questions.</p></div></div></div></div></div></section>
+<section class="cta" aria-labelledby="cta-title"><img src="assets/images/wide.jpg" alt="" width="2000" height="900" loading="lazy">
+<div class="wrap reveal">
+<h2 id="cta-title">Your mat is <em style="color:#e3cfae">waiting</em></h2>
+<p>Choose a class that meets you where you are. We will help you with the rest.</p>
+<div class="actions">
+<a class="btn light" href="contact.html#book">Book a class</a>
+<a class="btn outline-light" href="schedule.html">View the timetable</a></div></div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div><a class="brand" href="index.html" aria-label="Kaivalya, home"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M33 9.5A17 17 0 1 0 37 20"/><path d="M8 20c3-6 8-6 12 0s9 6 12 0c-3-6-8-6-12 0s-9 6-12 0Z"/></svg><span>KAIVALYA</span></a>
+<p class="tagline">The Art of Yoga.<br>The Science of Living.</p></div>
+        <nav aria-label="Footer">
+<h2>Explore</h2>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="classes.html">Classes</a></li>
+<li><a href="schedule.html">Schedule</a></li>
+<li><a href="contact.html">Contact</a></li></ul></nav>
+        <div>
+<h2>Practice</h2>
+<ul>
+<li><a href="classes.html#hatha">Hatha</a></li>
+<li><a href="classes.html#vinyasa">Vinyasa</a></li>
+<li><a href="classes.html#ashtanga">Ashtanga</a></li>
+<li><a href="classes.html#yin">Yin</a></li>
+<li><a href="classes.html#pranayama">Pranayama</a></li>
+<li><a href="classes.html#meditation">Meditation</a></li></ul></div>
+        <div>
+<h2>Visit</h2>
+<p>Studio address to be added<br>Phone and email to be added</p><a class="link" href="contact.html">Send an enquiry</a></div>
+      </div>
+      <div class="legal"><span>© <span data-year>2027</span> Kaivalya. Demonstration website.</span><span>Class times, workshops and testimonials are sample content.</span></div>
+    </div>
+  </footer>
+  <button class="round to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>

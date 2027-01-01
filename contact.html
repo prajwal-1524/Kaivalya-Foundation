@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact & Booking | Kaivalya Yoga</title>
+  <meta name="description" content="Demonstration booking enquiry form for Kaivalya yoga classes and workshops.">
+  <meta name="theme-color" content="#263D32">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.className = 'js';</script>
+  <script src="js/script.js" defer></script>
+</head>
+<body class="">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="wrap nav" aria-label="Main">
+      <a class="brand" href="index.html" aria-label="Kaivalya, home"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M33 9.5A17 17 0 1 0 37 20"/><path d="M8 20c3-6 8-6 12 0s9 6 12 0c-3-6-8-6-12 0s-9 6-12 0Z"/></svg><span>KAIVALYA</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span><b class="sr-only">Open menu</b></button>
+      <ul class="menu" id="menu">
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="classes.html">Classes</a></li>
+<li><a href="schedule.html">Schedule</a></li>
+<li><a href="contact.html" aria-current="page">Contact</a></li>
+<li>
+<a class="btn small" href="contact.html#book">Book a class</a></li></ul>
+    </nav>
+  </header>
+  <main id="main">
+<header class="page-hero">
+<div class="wrap">
+<div>
+<p class="eyebrow">Contact and booking</p>
+<h1>Begin with <em>a hello</em></h1></div>
+<p class="lead">Tell us what you are looking for and which class interests you.</p></div></header>
+<section class="wrap" id="book" style="padding-bottom:var(--space)" aria-label="Booking enquiry">
+<div class="contact-grid">
+<div>
+<h2>Visit Kaivalya</h2>
+<ul class="details">
+<li><strong>Studio</strong>Address to be added</li>
+<li><strong>Phone</strong>Number to be added</li>
+<li><strong>Email</strong>Address to be added</li>
+<li><strong>First class</strong>Arrive ten minutes early, in comfortable clothing.</li></ul>
+<figure class="arch"><img src="assets/images/hatha.jpg" alt="Seated figure on a ridge facing the morning sun" width="1000" height="1250" loading="lazy"></figure></div>
+<div>
+<p class="tag-demo">Demonstration form: nothing is sent or stored</p>
+<noscript>
+<p>The demonstration form needs JavaScript.</p></noscript>
+<form class="form" id="booking-form" method="post" action="#" novalidate>
+<div class="field">
+<label for="name">Name</label><input type="text" autocomplete="name" maxlength="80" id="name" name="name" required aria-describedby="name-error"><span class="error" id="name-error" aria-live="polite"></span></div>
+<div class="field">
+<label for="email">Email</label><input type="email" autocomplete="email" maxlength="120" id="email" name="email" required aria-describedby="email-error"><span class="error" id="email-error" aria-live="polite"></span></div>
+<div class="field">
+<label for="phone">Phone</label><input type="tel" autocomplete="tel" maxlength="24" id="phone" name="phone" required aria-describedby="phone-error"><span class="error" id="phone-error" aria-live="polite"></span></div>
+<div class="field">
+<label for="preferred">Preferred class</label><select id="preferred" name="preferred" required aria-describedby="preferred-error"><option value="">Choose a class</option><option>Hatha Yoga</option><option>Vinyasa Yoga</option><option>Ashtanga Yoga</option><option>Yin Yoga</option><option>Pranayama</option><option>Meditation</option><option>Workshop</option><option>Not sure yet</option></select><span class="error" id="preferred-error" aria-live="polite"></span></div>
+<div class="field full">
+<label for="message">Message</label><textarea maxlength="1000" id="message" name="message" required aria-describedby="message-error"></textarea><span class="error" id="message-error" aria-live="polite"></span></div>
+<div class="field full"><button class="btn" type="submit">Check my enquiry</button></div>
+<div class="status" id="form-status" role="status" tabindex="-1" hidden>
+<p></p></div></form></div></div></section>
+<section class="section sand" aria-labelledby="faq-title">
+<div class="wrap split" style="align-items:start">
+<div class="reveal">
+<p class="eyebrow">Before you arrive</p>
+<h2 id="faq-title">Questions, <em>gently answered</em></h2>
+<p>Still unsure? <a href="contact.html">Write to us</a>.</p></div>
+<div class="reveal">
+<div class="faq">
+<h3>
+<button type="button" id="fq0" aria-expanded="false" aria-controls="fa0">I have never done yoga. Where should I start?</button></h3>
+<div class="faq-panel" id="fa0" role="region" aria-labelledby="fq0">
+<div>
+<p>Begin with Hatha or Meditation. Tell your teacher you are new, and about any injuries, before class starts.</p></div></div>
+<h3>
+<button type="button" id="fq1" aria-expanded="false" aria-controls="fa1">Do I need to be flexible?</button></h3>
+<div class="faq-panel" id="fa1" role="region" aria-labelledby="fq1">
+<div>
+<p>No. Flexibility is something practice may develop, not an entry requirement. Blocks, straps and bolsters help each posture fit your body.</p></div></div>
+<h3>
+<button type="button" id="fq2" aria-expanded="false" aria-controls="fa2">What should I bring?</button></h3>
+<div class="faq-panel" id="fa2" role="region" aria-labelledby="fq2">
+<div>
+<p>Comfortable clothing and water. A personal mat is welcome. Please check with the studio which props are provided.</p></div></div>
+<h3>
+<button type="button" id="fq3" aria-expanded="false" aria-controls="fa3">I have an injury or health condition, or I am pregnant. Can I join?</button></h3>
+<div class="faq-panel" id="fa3" role="region" aria-labelledby="fq3">
+<div>
+<p>Please speak to your doctor first, then to your teacher before booking. Some practices and breathing techniques may need changing or avoiding.</p></div></div>
+<h3>
+<button type="button" id="fq4" aria-expanded="false" aria-controls="fa4">How soon before class should I arrive?</button></h3>
+<div class="faq-panel" id="fa4" role="region" aria-labelledby="fq4">
+<div>
+<p>Ten minutes early gives you time to settle, set up and ask questions.</p></div></div></div></div></div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div><a class="brand" href="index.html" aria-label="Kaivalya, home"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M33 9.5A17 17 0 1 0 37 20"/><path d="M8 20c3-6 8-6 12 0s9 6 12 0c-3-6-8-6-12 0s-9 6-12 0Z"/></svg><span>KAIVALYA</span></a>
+<p class="tagline">The Art of Yoga.<br>The Science of Living.</p></div>
+        <nav aria-label="Footer">
+<h2>Explore</h2>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="classes.html">Classes</a></li>
+<li><a href="schedule.html">Schedule</a></li>
+<li><a href="contact.html">Contact</a></li></ul></nav>
+        <div>
+<h2>Practice</h2>
+<ul>
+<li><a href="classes.html#hatha">Hatha</a></li>
+<li><a href="classes.html#vinyasa">Vinyasa</a></li>
+<li><a href="classes.html#ashtanga">Ashtanga</a></li>
+<li><a href="classes.html#yin">Yin</a></li>
+<li><a href="classes.html#pranayama">Pranayama</a></li>
+<li><a href="classes.html#meditation">Meditation</a></li></ul></div>
+        <div>
+<h2>Visit</h2>
+<p>Studio address to be added<br>Phone and email to be added</p><a class="link" href="contact.html">Send an enquiry</a></div>
+      </div>
+      <div class="legal"><span>© <span data-year>2027</span> Kivalya. Demonstration website.</span><span>Class times, workshops and testimonials are sample content.</span></div>
+    </div>
+  </footer>
+  <button class="round to-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>
